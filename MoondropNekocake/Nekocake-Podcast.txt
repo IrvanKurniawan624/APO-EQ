@@ -1,0 +1,11 @@
+# Moondrop Nekocake – Podcast
+Channel: ALL
+
+Preamp: -6 dB
+
+Filter: ON PK Fc 120 Hz Gain -4 dB Q 1.00
+Filter: ON PK Fc 300 Hz Gain +2 dB Q 1.00
+Filter: ON PK Fc 600 Hz Gain +1 dB Q 1.00
+Filter: ON PK Fc 1500 Hz Gain +2 dB Q 1.20
+Filter: ON PK Fc 3000 Hz Gain +2 dB Q 1.30
+Filter: ON PK Fc 7000 Hz Gain -2 dB Q 1.40

@@ -1,0 +1,14 @@
+# Moondrop Nekocake – Tapping
+Channel: ALL
+
+Preamp: -7 dB
+
+Filter: ON PK Fc 40 Hz Gain -4 dB Q 0.90
+Filter: ON PK Fc 100 Hz Gain -3 dB Q 1.00
+Filter: ON PK Fc 250 Hz Gain -2 dB Q 1.00
+Filter: ON PK Fc 600 Hz Gain -1 dB Q 1.00
+Filter: ON PK Fc 1500 Hz Gain +2 dB Q 1.20
+Filter: ON PK Fc 3000 Hz Gain +3 dB Q 1.30
+Filter: ON PK Fc 6000 Hz Gain +3 dB Q 1.40
+Filter: ON PK Fc 9000 Hz Gain +2 dB Q 1.40
+Filter: ON PK Fc 14000 Hz Gain +3 dB Q 0.90
